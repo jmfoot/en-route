@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS requests (id INTEGER PRIMARY KEY, day TEXT NOT NULL, user TEXT NOT NULL);
+CREATE INDEX IF NOT EXISTS requests_day_user ON requests(day,user);
